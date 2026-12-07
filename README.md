@@ -1,6 +1,8 @@
 # Drop It Like It's Prod — make.fun entry
 
-[![make.fun](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611/badge)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611)
+[![make.fun · u-cukimbekk-drop-it-like-it-s-prod-97590611](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
+[![rank](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/rts701/makefun-prod-drop-v2/rank.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
+[![reward](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/rts701/makefun-prod-drop-v2/reward.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
 [![repo](https://img.shields.io/badge/repo-makefun--prod--drop--v2-blue)](https://github.com/rts701/makefun-prod-drop-v2)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
